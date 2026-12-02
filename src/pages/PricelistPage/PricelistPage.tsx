@@ -204,9 +204,9 @@ export default function PricelistPage() {
       <section className="pricelist-2027-packages" aria-label="Pacchetti 2027">
         <h2 className="pricelist-2027-title">Nuovi prezzi in vigore da gennaio 2027</h2>
         <img
-          src={getOptimizedUrl(`${import.meta.env.BASE_URL}images/pacchetti-2027.jpeg`, 1600)}
-          srcSet={getSrcSet(`${import.meta.env.BASE_URL}images/pacchetti-2027.jpeg`)}
-          sizes="(max-width: 768px) calc(100vw - 2rem), 1200px"
+          src={getOptimizedUrl(`${import.meta.env.BASE_URL}images/listinoprezzi-2027-update.jpeg`, 720)}
+          srcSet={getSrcSet(`${import.meta.env.BASE_URL}images/listinoprezzi-2027-update.jpeg`, [400, 600, 720, 960, 1200, 1344])}
+          sizes="(max-width: calc(720px + 2rem)) calc(100vw - 2rem), 720px"
           alt="Pacchetti 2027"
           loading="lazy"
         />
